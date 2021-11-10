@@ -15,7 +15,7 @@ First of all you have to import the plugin.
 implementation 'com.github.unldenis:SquidGame-plugin:master-81955c7be4-1'
 ```
 ## Usage
-Just extend the abstract class <a href=""> SquidGameApi </a> which will automatically register your implementation without any additions!
+Just extend the abstract class <a href="https://github.com/unldenis/SquidGame-plugin/blob/master/src/main/java/com/github/unldenis/api/SquidGameApi.java"> SquidGameApi </a> which will automatically register your implementation without any additions!
 ```java
 import com.github.unldenis.api.SquidGameApi;
 import com.github.unldenis.gamelogic.MainGame;
