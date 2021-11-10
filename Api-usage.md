@@ -1,7 +1,7 @@
-Welcome to the SquidGame-plugin wiki!
-Below you will understand how to use the squidgame API for your addons!
-First of all you have to import the plugin.
-### Maven
+Welcome to the SquidGame-plugin wiki!<br>
+Below you will understand how to use the squidgame API for your addons!<br>
+First of all you have to import the plugin.<br>
+#### Maven
 ```xml
 <dependency>
     <groupId>com.github.unldenis</groupId>
@@ -10,7 +10,7 @@ First of all you have to import the plugin.
     <scope>provided</scope>
 </dependency>
 ```
-### Gradle
+#### Gradle
 ```xml
 implementation 'com.github.unldenis:SquidGame-plugin:master-81955c7be4-1'
 ```
