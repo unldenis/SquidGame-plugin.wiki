@@ -16,7 +16,7 @@ implementation 'com.github.unldenis:SquidGame-plugin:master-81955c7be4-1'
 ```
 ## Usage
 Just extend the abstract class <a href="https://github.com/unldenis/SquidGame-plugin/blob/master/src/main/java/com/github/unldenis/api/SquidGameApi.java"> SquidGameApi </a> which will automatically register your implementation without any additions.<br>
-In this example, every time a player is eliminated, I increase his stat.
+In this example, every time a player is eliminated, I increase his counter.
 ```java
 import com.github.unldenis.api.SquidGameApi;
 import com.github.unldenis.gamelogic.MainGame;
