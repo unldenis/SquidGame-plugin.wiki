@@ -14,3 +14,33 @@ First of all you have to import the plugin.
 ```xml
 implementation 'com.github.unldenis:SquidGame-plugin:master-81955c7be4-1'
 ```
+```java
+import com.github.unldenis.api.SquidGameApi;
+import com.github.unldenis.gamelogic.MainGame;
+import org.bukkit.entity.Player;
+
+import java.util.HashMap;
+import java.util.Map;
+import java.util.UUID;
+
+public class Stats extends SquidGameApi {
+    
+    private Map<UUID, Integer> playerDeaths = new HashMap<>();
+    
+    @Override
+    public void onPlayerJoin(Player player, MainGame mainGame) {
+        
+    }
+
+    @Override
+    public void onPlayerQuit(Player player, MainGame mainGame) {
+
+    }
+
+    @Override
+    public void onPlayerEliminated(Player player, MainGame mainGame) {
+        UUID playerUUID = player.getUniqueId();
+        playerDeaths.put(playerUUID, playerDeaths.getOrDefault(playerUUID, 0)+1);
+    }
+}
+```
