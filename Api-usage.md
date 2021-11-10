@@ -1,4 +1,3 @@
-Welcome to the SquidGame-plugin wiki!<br>
 Below you will understand how to use the squidgame API for your addons!<br>
 ## Import
 First of all you have to import the plugin.
